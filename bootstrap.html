@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TECHNOVA 2026 - National Level Symposium</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+.hero{
+    background: linear-gradient(135deg,#141e30,#243b55,#00c6ff);
+    color:white;
+    padding:120px 20px;
+    text-align:center;
+}
+.hero h1{
+    font-size:4rem;
+    font-weight:bold;
+    animation: fadeInDown 1.2s ease;
+}
+
+.hero p{
+    animation: fadeInUp 1.5s ease;
+}
+
+@keyframes fadeInDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeInUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero h1{
+    font-size:3rem;
+    font-weight:bold;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-weight:bold;
+    color:white;
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.05);
+    box-shadow:0 20px 40px rgba(169, 114, 114, 0.2);
+}
+.btn-primary:hover{
+    transform:scale(1.05);
+    transition:0.3s;
+}
+
+footer{
+    background:linear-gradient(
+    135deg,
+    #0f172a,
+    #1e293b
+    );
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.coordinator-card{
+    text-align:center;
+    padding:20px;
+    border-radius:10px;
+    background:#f8f9fa;
+}
+
+#about{
+    background: linear-gradient(
+    135deg,
+    #3c7ee8,
+    #148177,
+    #40e6ee
+    );
+    color:white;
+}
+
+#events{
+    background: linear-gradient(
+    135deg,
+    #e49cef,
+    #90d8ee,
+    #b5a0e7
+    );
+    color:white;
+}
+#schedule{
+    background: linear-gradient(
+    135deg,
+    #cee960,
+    #e5a4c6,
+    #93eee3
+    );
+}
+
+#register{
+    background: linear-gradient(
+    135deg,
+    #ee9fc6,
+    #8fdaeb,
+    #c5ec7e
+    );
+    color:white;
+}
+.coordinators{
+    background: linear-gradient(
+    135deg,
+    #e48ac7,
+    #a5c2ea,
+    #6b7280
+    );
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand fw-bold fs-3" href="#">
+🚀 TECHNOVA <span class="text-warning">2026</span>
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse"
+data-bs-target="#navbarNav"> <span class="navbar-toggler-icon"></span> </button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="#home">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#about">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#events">Events</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#schedule">Schedule</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#register">Register</a>
+</li>
+
+</ul>
+
+</div>
+</div>
+</nav>
+
+<!-- Hero Section -->
+
+<section id="home" class="hero">
+
+<div class="container">
+
+<h1>TECHNOVA 2026</h1>
+
+<p class="lead mt-3">
+National Level Technical Symposium
+</p>
+
+<p>
+Organized by Department of Information Technology
+</p>
+
+<a href="#register" class="btn btn-warning btn-lg mt-3">
+Register Now
+</a>
+
+</div>
+
+</section>
+<section class="py-5 text-white text-center"
+style="background:linear-gradient(135deg,#6d28d9,#edf261,#76f189);">
+
+<div class="container">
+
+<h2>⏳ Symposium Starts In</h2>
+
+<div class="row mt-4">
+
+<div class="col-md-3">
+<h1 id="days">00</h1>
+<p>Days</p>
+</div>
+
+<div class="col-md-3">
+<h1 id="hours">00</h1>
+<p>Hours</p>
+</div>
+
+<div class="col-md-3">
+<h1 id="minutes">00</h1>
+<p>Minutes</p>
+</div>
+
+<div class="col-md-3">
+<h1 id="seconds">00</h1>
+<p>Seconds</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+About Symposium
+</h2>
+
+<p class="text-center">
+TECHNOVA 2026 is a national-level technical symposium
+bringing together students, innovators, and technology
+enthusiasts from various colleges to showcase their talents,
+exchange ideas, and participate in exciting competitions.
+</p>
+
+</div>
+
+</section>
+
+<!--Event-->
+<section id="events" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+Events
+</h2>
+
+<div class="row g-4">
+
+<!-- Paper Presentation -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>📄 Paper Presentation</h4>
+
+<span class="badge bg-success">
+Team Event
+</span>
+
+<p class="mt-3">
+2-3 Members Per Team
+</p>
+
+</div>
+</div>
+</div>
+
+<!-- Coding Contest -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>💻 Coding Contest</h4>
+
+<span class="badge bg-success">
+Team Event
+</span>
+
+<p class="mt-3">
+2 Members Per Team
+</p>
+
+</div>
+</div>
+</div>
+
+<!-- Web Design -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>🌐 Web Design</h4>
+
+<span class="badge bg-success">
+Team Event
+</span>
+
+<p class="mt-3">
+2-3 Members Per Team
+</p>
+
+</div>
+</div>
+</div>
+
+<!-- AI Quiz -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>🤖 AI Quiz</h4>
+
+<span class="badge bg-success">
+Individual Event
+</span>
+
+<p class="mt-3">
+One Member
+</p>
+
+</div>
+</div>
+</div>
+
+<!-- Project Expo -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>🚀 Project Expo</h4>
+
+<span class="badge bg-success">
+Team Event
+</span>
+
+<p class="mt-3">
+Maximum 4 Members Per Team
+</p>
+
+</div>
+</div>
+</div>
+
+<!-- Tech Treasure Hunt -->
+
+<div class="col-md-4">
+<div class="card shadow-lg h-100">
+<div class="card-body text-center">
+
+<h4>🎯 Tech Treasure Hunt</h4>
+
+<span class="badge bg-success">
+Team Event
+</span>
+
+<p class="mt-3">
+3 Members Per Team
+</p>
+
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Schedule -->
+
+<section id="schedule" class="py-5">
+
+<div class="container">
+
+<h2 class="section-title">
+Event Schedule
+</h2>
+
+<div class="table-responsive">
+
+<table class="table table-bordered table-striped">
+
+<thead class="table-dark">
+<tr>
+<th>Time</th>
+<th>Event</th>
+<th>Coordinator</th>
+<th>Coordinator Number</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>09:00 AM</td>
+<td>Inauguration</td>
+<td>Kalpana K</td>
+<td>9876543210</td>
+</tr>
+
+<tr>
+<td>10:00 AM</td>
+<td>Paper Presentation</td>
+<td>Samyuktha H</td>
+<td>9876543211</td>
+</tr>
+
+<tr>
+<td>11:30 AM</td>
+<td>Coding Contest</td>
+<td>Kathir S</td>
+<td>9876543212</td>
+</tr>
+
+<tr>
+<td>01:00 PM</td>
+<td>Lunch Break</td>
+<td>Event Team</td>
+<td>9876543213</td>
+</tr>
+
+<tr>
+<td>02:00 PM</td>
+<td>Web Design Competition</td>
+<td>Divya K</td>
+<td>9876543214</td>
+</tr>
+
+<tr>
+<td>03:00 PM</td>
+<td>AI Quiz</td>
+<td>Vignesh P</td>
+<td>9876543215</td>
+</tr>
+
+<tr>
+<td>04:00 PM</td>
+<td>Prize Distribution</td>
+<td>Maha K</td>
+<td>9876543216</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</section>
+<section class="py-5 text-center text-white"
+style="background:linear-gradient(135deg,#e5dd45,#c2c07e,#d8d62d);">
+
+<div class="container">
+
+<h2>🏆 Prize Pool</h2>
+
+<h1 class="display-4 fw-bold">
+₹50,000+
+</h1>
+
+<p>
+Exciting cash prizes, certificates and goodies.
+</p>
+
+</div>
+
+</section>
+
+<!--fees-->
+
+<section class="py-5"
+style="background:linear-gradient(135deg,#e09226,#deb077,#e27b44);">
+
+<div class="container">
+
+<h2 class="section-title text-white">
+💰 Registration Fees
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card shadow-lg">
+<div class="card-body">
+<h4>Individual Events</h4>
+<h2 class="text-success">₹100</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow-lg">
+<div class="card-body">
+<h4>Team Events</h4>
+<h2 class="text-primary">₹200</h2>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card shadow-lg">
+<div class="card-body">
+<h4>Project Expo</h4>
+<h2 class="text-danger">₹400</h2>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Registration -->
+
+<section id="register" class="py-5 bg-light">
+
+<div class="container">
+
+<h2 class="section-title">
+Registration Form
+</h2>
+
+<div class="row justify-content-center">
+
+<div class="col-md-6">
+
+<form onsubmit="showMessage(event)">
+
+<div class="mb-3">
+<label class="form-label">Full Name</label>
+<input type="text" class="form-control">
+</div>
+<div class="mb-3">
+<label class="form-label">Participation Type</label>
+
+<select class="form-select">
+<option>Individual</option>
+<option>Team</option>
+</select>
+
+</div>
+
+<div class="mb-3">
+<label class="form-label">Team Name</label>
+<input type="text"
+class="form-control"
+placeholder="Enter Team Name">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Number of Team Members</label>
+
+<select class="form-select">
+
+<option>1</option>
+<option>2</option>
+<option>3</option>
+<option>4</option>
+
+</select>
+
+</div>
+<div class="mb-3">
+<label class="form-label">College Name</label>
+<input type="text" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Email</label>
+<input type="email" class="form-control">
+</div>
+
+<div class="mb-3">
+<label class="form-label">Select Event</label>
+
+
+
+<select class="form-select">
+
+<option>Paper Presentation (team-Max 3 Members)</option>
+<option>Coding Contest (Team - 2 Members)</option>
+<option>Web Design (Team - 2 to 3 Members)</option>
+<option>AI Quiz (Individual)</option>
+<option>Project Expo (Team - Max 4 Members)</option>
+<option>Tech Treasure Hunt (Team - 3 Members)</option>
+
+</select>
+
+</div>
+
+<button class="btn btn-primary w-100">
+Register
+</button>
+<p id="successMsg"
+style="color:rgb(242, 218, 62);
+font-weight:bold;
+text-align:center;
+margin-top:15px;">
+</p>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Coordinators -->
+
+<section class="py-5 coordinators">
+
+<div class="container">
+
+<h2 class="section-title">
+Event Coordinators
+</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="coordinator-card shadow">
+<h5>Kalpana K</h5>
+<p>Student Coordinator</p>
+
+<hr>
+
+<h5>Kathir S</h5>
+<p>Student Coordinator</p>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="coordinator-card shadow">
+
+<h5>Dr. R. Kumar</h5>
+<p>Faculty Coordinator</p>
+
+<hr>
+
+<h5>Mrs. S. Priya</h5>
+<p>Faculty Coordinator</p>
+
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="coordinator-card shadow">
+<h5>Technical Team</h5>
+<p>Event Management</p>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+<p class="mb-0">
+© 2026 TECHNOVA Symposium | Department of IT
+</p>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+
+let countDownDate =
+new Date("March 20, 2027 09:00:00").getTime();
+
+setInterval(function(){
+
+let now = new Date().getTime();
+
+let distance = countDownDate - now;
+
+let days = Math.floor(distance/(1000*60*60*24));
+
+let hours = Math.floor(
+(distance%(1000*60*60*24))
+/
+(1000*60*60)
+);
+
+let minutes = Math.floor(
+(distance%(1000*60*60))
+/
+(1000*60)
+);
+
+let seconds = Math.floor(
+(distance%(1000*60))
+/
+1000
+);
+
+document.getElementById("days").innerHTML = days;
+document.getElementById("hours").innerHTML = hours;
+document.getElementById("minutes").innerHTML = minutes;
+document.getElementById("seconds").innerHTML = seconds;
+
+},1000);
+
+</script>
+<script>
+
+function showMessage(event)
+{
+    event.preventDefault();
+
+    document.getElementById("successMsg")
+    .innerHTML =
+    "✅ Registration Successful! See you at TECHNOVA 2026.";
+}
+
+</script>
+
+</body>
+</html>

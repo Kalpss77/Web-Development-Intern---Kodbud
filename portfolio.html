@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalpana K | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(15,23,42,.95);
+    z-index:1000;
+}
+
+.logo{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:3px solid #38bdf8;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    font-weight:700;
+    color:#38bdf8;
+    box-shadow:0 0 15px #38bdf8;
+}
+.logo:hover{
+    transform:scale(1.1);
+    transition:0.3s;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.home{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#2563eb);
+}
+
+.home h1{
+    font-size:65px;
+}
+
+.home span{
+    color:#38bdf8;
+}
+
+.home p{
+    font-size:22px;
+    margin-top:15px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 30px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+}
+.btn:hover{
+    background:white;
+    transform:translateY(-3px);
+    transition:0.3s;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    color:#38bdf8;
+    margin-bottom:50px;
+}
+
+.about-card{
+    background:#1e293b;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    line-height:1.8;
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+}
+
+.skill-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill-container span{
+    background:#1e293b;
+    color:#38bdf8;
+    border:1px solid #38bdf8;
+    padding:12px 22px;
+    border-radius:30px;
+    font-weight:500;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.skill-container span:hover{
+    background:#38bdf8;
+    color:#0f172a;
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #38bdf8;
+}
+
+#education .project-card{
+    margin-bottom:20px;
+}
+
+
+.bar{
+    width:100%;
+    height:12px;
+    background:#334155;
+    border-radius:20px;
+}
+
+.fill{
+    height:100%;
+    border-radius:20px;
+    background:#38bdf8;
+}
+
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.project-card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+}
+
+.project-card h3{
+    color:#38bdf8;
+    margin-bottom:10px;
+}
+
+#contact{
+    text-align:center;
+}
+
+.contact-text{
+    color:#94a3b8;
+    margin-bottom:30px;
+}
+
+.social-links{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.social-links a{
+    text-decoration:none;
+    color:white;
+    padding:12px 24px;
+    border:2px solid #38bdf8;
+    border-radius:50px;
+    transition:.3s;
+    font-weight:500;
+}
+
+.social-links a:hover{
+    background:#38bdf8;
+    color:#0f172a;
+    transform:translateY(-5px);
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+}
+
+@media(max-width:768px){
+
+.home h1{
+    font-size:40px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    margin-top:10px;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">KK</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#nptel">NPTEL</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="home">
+
+<div>
+    
+<h1>Hi, I'm <span>Kalpana K</span></h1>
+
+<p>
+Information Technology <br>
+
+Java Developer | Web Developer | Android App Developer
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+<a href="resume.pdf" target="_blank" class="btn">Download Resume</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-card">
+
+<p>
+Hello! I'm Kalpana, a passionate Information Technology student at
+Sona College of Technology. I enjoy developing applications using
+Java, Python, HTML and CSS. My interests include software development,
+web development and problem solving.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2 class="section-title">Education</h2>
+
+<div class="project-card">
+    <h3>🎓 B.Tech Information Technology</h3>
+    <p>Sona College of Technology</p>
+    <p>2024 - 2028</p>
+    <p><strong>CGPA:</strong> 8.53 (Up to 3rd Semester)</p>
+</div>
+
+<div class="project-card">
+    <h3>📚 HSC</h3>
+    <p>Sri Vidhya Bharati Matric.Hr.Sec.School</p>
+    <p>2023-2024</p>
+    <p><strong>Score:</strong> 535/600 (89.2%)</p>
+</div>
+
+<div class="project-card">
+    <h3>🏫 SSLC</h3>
+    <p>Sri Vidhya Bharati Matric.Hr.Sec.School</p>
+    <p>2021-2022</p>
+    <p><strong>Score:</strong> 477/500 (95.4%)</p>
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skill-container">
+
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Java</span>
+    <span>Python</span>
+    <span>C</span>
+    <span>C++</span>
+    <span>GitHub</span>
+    <span>VS Code</span>
+    <span>Android Studio</span>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Employee Management System</h3>
+<p>
+Developed using Java Swing and MySQL to manage employee records.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Expense Tracker</h3>
+<p>
+Desktop application for recording and analyzing expenses.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Fitness Tracker App</h3>
+<p>
+Developed a fitness tracking application to monitor workouts, calories, and fitness goals.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Smart Safety Companion</h3>
+<p>
+Developed an Android safety application for emergency alerts and real-time location tracking.
+</p>
+</div>
+
+</div>
+
+</section>
+<section id="certifications">
+
+<h2 class="section-title">Certifications</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Deloitte Technology Job Simulation</h3>
+<p>Forage</p>
+</div>
+
+<div class="project-card">
+<h3>Full Stack Development</h3>
+<p>Certification Course</p>
+</div>
+
+<div class="project-card">
+<h3>Digital 101-30 Hours</h3>
+<p>FutureSkills</p>
+</div>
+
+<div class="project-card">
+<h3>Solutions Architecture Job Simulation</h3>
+<p>AWS and Forage</p>
+</div>
+
+
+</div>
+
+</section>
+
+<section id="nptel">
+
+<h2 class="section-title">NPTEL Certifications</h2>
+
+<div class="projects">
+
+<div class="project-card">
+    <h3>Programming in Java</h3>
+    <p>NPTEL - IIT Kharagpur</p>
+    <p><strong>Score:</strong> 98%</p>
+    <p>Elite + Gold</p>
+</div>
+
+<div class="project-card">
+    <h3>Fundamental Algorithms: Design and Analysis</h3>
+    <p>NPTEL - IIT Kharagpur</p>
+    <p><strong>Score:</strong> 71%</p>
+    <p>Elite</p>
+</div>
+
+<div class="project-card">
+    <h3>Design Thinking- A Primer</h3>
+    <p>NPTEL - IIT Madras</p>
+    <p><strong>Score:</strong> 62%</p>
+    <p>Elite</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="contact">
+
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p class="contact-text">
+        Feel free to connect with me through the platforms below.
+    </p>
+
+    <div class="social-links">
+
+        <a href="mailto:kalpss77krish@gmail.com">📧 Email</a>
+
+        <a href="https://github.com/Kalpss77" target="_blank">
+            💻 GitHub
+        </a>
+
+        <a href="https://www.linkedin.com/in/kalpanakrishnan3017" target="_blank">
+            🔗 LinkedIn
+        </a>
+
+    </div>
+
+    <h3 style="text-align:center;color:#38bdf8;margin-top:40px;">
+    Send Me a Message
+</h3>
+
+<form onsubmit="showMsg(event)"
+style="max-width:500px;margin:30px auto;">
+
+    <input
+    type="text"
+    placeholder="Your Name"
+    required
+    style="width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px;">
+
+    <input
+    type="email"
+    placeholder="Your Email"
+    required
+    style="width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px;">
+
+    <textarea
+    placeholder="Your Message"
+    required
+    style="width:100%;height:120px;padding:12px;margin:10px 0;border:none;border-radius:8px;"></textarea>
+
+    <button type="submit" class="btn">
+        Send Message
+    </button>
+
+</form>
+<script>
+function showMsg(event)
+{
+    event.preventDefault();
+
+    alert("Message Sent Successfully!");
+
+    document.querySelector("form").reset();
+}
+</script>
+
+</section>
+
+<footer>
+
+<p>© 2026 Kalpana K. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
